@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.21.2"
+  version: "0.21.3"
 
 package:
   name: r-sandpaper
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/carpentries/sandpaper/archive/refs/tags/${{ version }}.tar.gz
-  sha256: d9cd6ed5fa37402189625ce61feeb41c77cea6928da43cfd4b0630d985d33c63
+  sha256: 1fbdc370673f8db3d5ec0c45a9d4480c52f0cf40fc020b36a2496c36b6246725
 
 build:
   number: 0
